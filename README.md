@@ -4,4 +4,4 @@
 
  2.HTML 5 Semantic Elements 
 
- https://saral-pro.github.io/Front-End-Web-Development---Lab/HTML5-Semantic Elements.html
+ https://saral-pro.github.io/Front-End-Web-Development---Lab/HTML5-Semantic.html
